@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Auteurs</title>
+<style>
+body{
+    margin:0;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+}
+h1{
+    font-weight:300;
+    font-size:42px;
+    letter-spacing:2px;
+    text-align:center;
+}
+</style>
+</head>
+<body>
+<h1>
+Hakan Ozturk<br>
+Caner Altintas<br>
+Geremie Basesa
+</h1>
+</body>
+</html>
